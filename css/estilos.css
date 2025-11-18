@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body {
+    background: #f4f6f9;
+    color: #333;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo{
+    color: white;
+}
+
+.navbar {
+     background-color: #1565C0;
+    padding: 15px 30px;
+    border-color: #1e88e5;
+    
+    
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-align: center;
+    gap: 10px;
+}
+
+.navbar p{
+    color: white;
+}
+
+
+.navbar ul{
+ 
+    padding: auto;
+    border-radius: 20px;
+}
+
+.navbar li{
+
+    padding: auto;
+    border-radius: 20px;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    justify-content: center;
+    padding-right: 20px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    background-color: #00E5FF;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+.nav-links a:hover {
+    background-color: #00B8D4;
+}
+
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h1,h2{
+   
+    border-radius: 20px;
+}
+
+footer{
+    background-color:#1565C0;
+    color: white;
+    text-align: center;
+    margin-top: auto;
+    border-radius: 20px;
+}
+
+
+.content {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+
+    text-align: center;  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.content > * {
+    margin-bottom: 20px;    
+    border-radius: 20px;
+}
+
+.content h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 30px 0;
+    border: 2px solid #1e88e5;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1e88e5;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    margin-top: 20px;
+ 
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e3f2fd;
+    border-left: 4px solid #1e88e5;
+    font-weight: bold;
+}
+
+#mensaje button{
+    margin-top: 20px;
+}
+
+
